@@ -1,9 +1,13 @@
 vim.g.base46_cache = vim.fn.stdpath "data" .. "/base46/"
 vim.g.mapleader = " "
 vim.keymap.set("n", "<C-F>", "<cmd>silent !tmux neww tmux-sessionizer<CR>")
-vim.keymap.set("n", "<M-C-F>", "<cmd>silent !tmux neww switcher<CR>")
+vim.keymap.set("n", "<M-C-F>", "<cmd>silent !tmux neww man-fzf<CR>")
 -- vim.keymap.set("n", "<M-C-F>", "<cmd>silent !tmux neww /home/ghostgamer/Scripts/stream<CR> <cmd>silent !tmux neww rmpc<CR>")
 vim.keymap.set("n", "<M-C-S>", "<cmd>silent !tmux neww rmpc<CR>")
+vim.opt.tabstop = 4
+vim.opt.shiftwidth = 4
+vim.opt.softtabstop = 4
+vim.opt.expandtab = true
 
 -- bootstrap lazy and all plugins
 local lazypath = vim.fn.stdpath "data" .. "/lazy/lazy.nvim"
